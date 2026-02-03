@@ -1,0 +1,397 @@
+{
+    "cycle": 924,
+    "weights": {
+        "RECRUIT": 15.301270883841182,
+        "PLAN_HEIST": 1.8455654868693472,
+        "MINT_ART": 55.64414368409844,
+        "HYPE_MARKETING": 2.384199358912884,
+        "BRIBE_AUTHORITY": 1.0,
+        "CORPORATE_ESPIONAGE": 1.8671426064873473,
+        "ARBITRAGE_TRADING": 1.9522080969734503,
+        "POLITICAL_LOBBYING": 1.5714395854976488,
+        "CREATE_DAO": 2.194659486554538,
+        "INTIMIDATE_RIVAL": 1.0,
+        "HOLD": 1.0,
+        "TRADE": 1.0,
+        "EXECUTE_HEIST": 328.42652257300136,
+        "CYBER_WARFARE": 1.0,
+        "HOSTILE_TAKEOVER": 1.0,
+        "ARBITRAGE_TRADE": 173.67878630680332,
+        "GOSSIP": 1.0,
+        "RESEARCH": 0.1
+    },
+    "epsilon": 0.2,
+    "history": [
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "GOSSIP",
+            "reward": 0,
+            "new_weight": 1.0,
+            "level_event": null
+        },
+        {
+            "cycle": 924,
+            "action": "ARBITRAGE_TRADE",
+            "reward": 0,
+            "new_weight": 173.67878630680332,
+            "level_event": null
+        }
+    ],
+    "xp": {
+        "AGGRESSION": 4690,
+        "CREATIVITY": 6788,
+        "INFLUENCE": 7004
+    },
+    "levels": {
+        "AGGRESSION": 94,
+        "CREATIVITY": 136,
+        "INFLUENCE": 141
+    },
+    "unlocked_abilities": [
+        "HYPE_MARKETING",
+        "BRIBE_AUTHORITY",
+        "CORPORATE_ESPIONAGE",
+        "ARBITRAGE_TRADING",
+        "POLITICAL_LOBBYING",
+        "CREATE_DAO",
+        "INTIMIDATE_RIVAL",
+        "CYBER_WARFARE",
+        "HOSTILE_TAKEOVER"
+    ]
+}
